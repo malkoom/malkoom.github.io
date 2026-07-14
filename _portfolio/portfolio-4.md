@@ -1,6 +1,6 @@
 ---
 title: "HEXICAL"
-excerpt: "Juego arcade hecho con Raylib<br/><img src='/images/Borzoi.png'>"
+excerpt: "Juego arcade hecho con Raylib<br/><img src='/images/hexical.png'>"
 collection: portfolio
 ---
 
